@@ -45,12 +45,12 @@
     {
       "name": "HGhubX",
       "bundleIdentifier": "com.hghub.huangguo",
-      "version": "3.5.3",
-      "versionDate": "2026-12-06T06:48:32Z",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.3/HGhubX_3.5.3_ios.ipa",
-      "size": 6108530,
+      "version": "3.5.7",
+      "versionDate": "2026-12-06T17:36:13Z",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.5.7/HGhubX_3.5.7_ios.ipa",
+      "size": 6253778,
       "developerName": "zxsos",
-      "localizedDescription": "# HGhubX v3.5.3\n\n本版带来统一跨平台局域网互联与「播放接力」、全端多屏幕比例与折叠形态统一布局、官方语言包按需下载与全端语义化多语言、桌面/移动界面重构与性能深度优化、插件声明式登录表单，以及旧版 Safari 启动、HarmonyOS 深色模式与日志导出等多项跨端修复；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.0`）。\n\n## 新增与优化\n1. **统一跨平台局域网互联与「播放接力」（#461、#466、#467）**：桌面端、手机端与 Android TV 现可通过「设置 → 局域网互联」可视化空间互联视图相互发现、配对并双向同步视频源、收藏、观看记录、屏蔽标签与线路偏好；播放页支持一键「播放接力」将当前剧集与进度无缝转交至局域网内已配对设备。已配对设备支持后台静默在线发现、固定端口优先直连与离线卡片直接重连，并保留与旧版 `tv-v3.4.0`/`3.4.1` 及浏览器推源的兼容互通。\n2. **全端屏幕比例与折叠形态统一布局（#478）**：针对 `21:9` 细长外屏、`16:10`/`3:4` 阔屏、`1:1`–`4:3` 大折叠内屏、上下小折叠悬停与三折屏/平板建立统一的屏幕比例分档；Android、HarmonyOS 与 iPad/iOS 展开或横置时共享 `2/3 + 1/3` 左侧观影与右侧「详情 / 选集 / 评论」侧停面板、`1/2 + 1/2` 书本分栏、悬停坐姿深色播控台及「设置」左右主从双栏（直接内嵌「视频源」与「局域网互联」空间视图），大折叠展开与平板旋转不再误入手机横屏全屏；伴随弹层自动切为不遮挡中心画面的右侧抽屉，登录、选线、局域网互联等独立弹层原地升级居中弹窗，开合旋转全程不卸载、不丢失输入焦点与已填内容。\n3. ",
+      "localizedDescription": "# HGhubX v3.5.7\n\n本版继 `v3.5.5` 后正式发布（`v3.5.6` 因 iOS 与 HarmonyOS 打包报错未对外发版），新增视频源插件异步执行、严格 HTTPS 子域通配符与白名单播放请求头，提供全端零权限无痕「浏览源站」兜底窗口，升级完整 Android Material Design 3 动态主题与 Windows NSIS 原地免卸载覆盖安装向导，并修复 iOS 取消静音被动暂停、浅色模式全黑界面系统栏图标发黑、收藏筛选乱序及 iOS/HarmonyOS 构建问题；覆盖 Windows、macOS、Linux、Android、iOS 与 HarmonyOS 标准版（Android TV 见独立 `tv-v3.5.1`）。\n\n## 新增与优化\n1. **视频源插件异步方法、HTTPS 子域通配符与安全播放请求头（#517）**：QuickJS 插件沙箱支持 `async`/`Promise` 方法在超时窗口内自动解析；`manifest.network.origins` 与 `mediaOrigins` 上限扩至 64 项并支持严格 `https://*.<domain>.<tld>` 通配符；`PlayInfo.headers` 支持白名单 `Referer` 与 `User-Agent`（剥离敏感凭据并在切线、切源时自动隔离）。\n2. **全端零权限无痕「浏览源站」独立窗口兜底（#523）**：针对启用浏览器校验的源站，报错恢复操作栏与「设置 → 视频源」单源更多菜单新增「浏览源站」，在桌面端（Windows / macOS / Linux）与移动端（Android / iOS / HarmonyOS）应用内打开零 IPC 权限、锁死当前源域名白名单且拦截广告弹窗的无痕浏览窗，关闭即清痕且不触碰主界面本地数据。\n3. **Android ",
       "iconURL": "https://avatars.githubusercontent.com/u/88264662?v=4",
       "screenshotURLs": [],
       "minOSVersion": "15.0"
