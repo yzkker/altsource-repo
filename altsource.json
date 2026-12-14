@@ -58,12 +58,12 @@
     {
       "name": "Force Duo",
       "bundleIdentifier": "com.34306.forceDuo",
-      "version": "1.2",
-      "versionDate": "2026-11-16T04:17:35Z",
-      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.2/ForceDuo-unsigned.ipa",
-      "size": 448051,
+      "version": "2.1",
+      "versionDate": "2026-12-13T17:56:08Z",
+      "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
+      "size": 534724,
       "developerName": "34306",
-      "localizedDescription": "fix for file scan error",
+      "localizedDescription": "fix when icloud drive is not exist -> fall back user's on iPhone storage",
       "iconURL": "https://github.com/34306.png",
       "screenshotURLs": [],
       "minOSVersion": "27.0"
@@ -86,11 +86,47 @@
       "bundleIdentifier": "com.ios151.one",
       "developerName": "ios151",
       "subtitle": "ONE·一个 原生 iOS 客户端",
-      "localizedDescription": "One 是 ONE·一个 的第三方原生 iOS 客户端（SwiftUI，iOS 16+，iPhone / iPad 通用，适配 iPhone Duo）。图文、影视点播、阅读、电台、写真、漫画，系统原生播放器（画中画、AirPlay）和外部播放器，分片多连接并发下载（文件在「文件」App 里），收藏、搜索、评论。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
+      "localizedDescription": "One 是 ONE·一个 的第三方原生 iOS 客户端（SwiftUI，iOS 15+，iPhone / iPad 通用，适配 iPhone Duo）。图文、影视点播、阅读、电台、写真、漫画，系统原生播放器（画中画、AirPlay）和外部播放器，分片多连接并发下载（文件在「文件」App 里），收藏、搜索、评论。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
       "iconURL": "https://raw.githubusercontent.com/ios151/One-releases/main/icon.png",
       "tintColor": "#007AFF",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "2.1.2",
+          "buildVersion": "29",
+          "date": "2026-12-14T03:28:49Z",
+          "localizedDescription": "• 改进：电台、影视打开更快，不再多等几秒\n• 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
+          "size": 1667780,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.1",
+          "buildVersion": "28",
+          "date": "2026-12-14T01:15:03Z",
+          "localizedDescription": "• 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n• 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "buildVersion": "27",
+          "date": "2026-12-13T22:25:32Z",
+          "localizedDescription": "• 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n• 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.0.2",
+          "buildVersion": "26",
+          "date": "2026-12-13T17:15:25Z",
+          "localizedDescription": "• 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n• 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n• 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
+          "size": 1585141,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.0.1",
           "buildVersion": "25",
@@ -298,6 +334,24 @@
       "tintColor": "#1E8FC7",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.71",
+          "buildVersion": "137",
+          "date": "2026-12-13",
+          "size": 3893984,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "localizedDescription": "Fixes hotd0g on iOS 15, which 0.9.70 broke: every folder was refused, sideloaded and with TrollStore.",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9.70",
+          "buildVersion": "136",
+          "date": "2026-12-13",
+          "size": 3890990,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.70/WQFiles.ipa",
+          "localizedDescription": "hotd0g no longer wears out the Siri Shortcuts service, a build for TrollStore and TrollStore Lite (WQFiles-trollstore.tipa), app names on iOS 16.4, 17.3, 17.7 and 18, the Spectrum theme and Home layouts, Favorites and Exclude by long press, and hints that name the real cause when hotd0g is cut off.",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.63",
           "buildVersion": "135",
