@@ -92,6 +92,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.73",
+          "buildVersion": "139",
+          "date": "2026-12-16",
+          "size": 4009125,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+          "localizedDescription": "Folders as icons, thumbnails for pictures and videos, file kinds in the list, select search results to move or delete them. Files iOS won't let you save open read-only; hotd0g setup opens by itself when it's all that's missing.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.72",
           "buildVersion": "138",
           "date": "2026-12-14",
