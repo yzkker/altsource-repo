@@ -92,6 +92,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.74",
+          "buildVersion": "140",
+          "date": "2026-12-17",
+          "size": 4032978,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
+          "localizedDescription": "Search results like a folder (details, sorting, icons), search subfolders from the search field, path suggestions in Go to Path, copy several items at once. Sizes count space on disk; full screen on the iPhone Duo; media controls no longer open WQ Files.",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.73",
           "buildVersion": "139",
           "date": "2026-12-16",
