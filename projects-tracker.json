@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T22:44:11.946547+00:00",
+  "checkInterval": "6 hours",
+  "totalProjects": 9,
+  "projects": [
+    {
+      "name": "MLoc",
+      "repository": "https://github.com/huami1314/mloc",
+      "path": null,
+      "release": {
+        "tag": "v1.4",
+        "name": "MLoc 1.4",
+        "version": "v1.4",
+        "publishedAt": "2026-12-22T22:00:34Z",
+        "url": "https://github.com/huami1314/mloc/releases/tag/v1.4",
+        "body": "基于 **CVE-2026-114015** 的 gs-loc MITM 下发本机定位：`locationd` 读到的 `isSimulatedBySoftware` 与 `isProducedByAccessory` **都是 `false`**，不会被判定为模拟定位。\n\n**支持版本**：iOS / iPadOS **26.0 – 27.3**\n**27.3.1 已修复**该漏洞，升级后不可用（18.7.13 / 17.7.12 之后同理）。iOS 26.x 没有单独修复版本，整条均未修复。\n\n上游项目：[wloc-ios](https://github.com/ios151/wloc-ios-source)\n\n> 本机隧道依赖 Network Extension 权限，需用具备该权限的证书签名安装。仅限你自己拥有并控制的设备。\n",
+        "assets": [
+          {
+            "name": "MLoc.ipa",
+            "downloadUrl": "https://github.com/huami1314/mloc/releases/download/v1.4/MLoc.ipa",
+            "size": 4095886,
+            "contentType": "application/octet-stream"
+          }
+        ]
+      },
+      "latestTag": {
+        "name": "v1.4",
+        "commit": "517095bda43bffcc7c179e49f8fda4176941f611",
+        "url": "https://api.github.com/repos/huami1314/mloc/zipball/refs/tags/v1.4"
+      },
+      "latestCommit": {
+        "sha": "fa29cedfee9b111ec64d6af9e4398968a3a17222",
+        "shortSha": "fa29ced",
+        "message": "docs: 文档里 WLOC 改称 gs-loc MITM，刷新流程更新为后台自动",
+        "date": "2026-12-22T22:07:30Z",
+        "author": "huami1314",
+        "url": "https://github.com/huami1314/mloc/commit/fa29cedfee9b111ec64d6af9e4398968a3a17222"
+      },
+      "status": "ok",
+      "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
+      "defaultBranch": "main",
+      "stars": 209,
+      "forks": 38,
+      "repositoryUpdatedAt": "2026-12-23T22:40:11Z",
+      "checkedAt": "2026-12-23T22:44:06.877534+00:00"
+    },
+    {
+      "name": "Reloc2",
+      "repository": "https://github.com/Reukix/Reloc2",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": {
+        "sha": "6889caa7b79d717cd5e69f047724fab33d1a7159",
+        "shortSha": "6889caa",
+        "message": "Update README: add Quantumult X Tailscale support and iPhone test status",
+        "date": "2026-12-23T06:55:46Z",
+        "author": "Reukix",
+        "url": "https://github.com/Reukix/Reloc2/commit/6889caa7b79d717cd5e69f047724fab33d1a7159"
+      },
+      "status": "ok",
+      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "defaultBranch": "main",
+      "stars": 281,
+      "forks": 74,
+      "repositoryUpdatedAt": "2026-12-23T22:38:00Z",
+      "checkedAt": "2026-12-23T22:44:07.983827+00:00"
+    },
+    {
+      "name": "iReloc",
+      "repository": "https://github.com/copymuse/iReloc",
+      "path": null,
+      "release": {
+        "tag": "1.1.0",
+        "name": "v1.1.0",
+        "version": "1.1.0",
+        "publishedAt": "2026-12-10T12:20:10Z",
+        "url": "https://github.com/copymuse/iReloc/releases/tag/1.1.0",
+        "body": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
+        "assets": [
+          {
+            "name": "iReloc-v1.1.0.ipa",
+            "downloadUrl": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+            "size": 6845016,
+            "contentType": "application/octet-stream"
+          }
+        ]
+      },
+      "latestTag": {
+        "name": "1.1.0",
+        "commit": "e9fbb9c9a69ee8edac54891245ba96edaa962bbf",
+        "url": "https://api.github.com/repos/copymuse/iReloc/zipball/refs/tags/1.1.0"
+      },
+      "latestCommit": {
+        "sha": "e9fbb9c9a69ee8edac54891245ba96edaa962bbf",
+        "shortSha": "e9fbb9c",
+        "message": "README FIX",
+        "date": "2026-12-10T12:16:21Z",
+        "author": "CopyMuse",
+        "url": "https://github.com/copymuse/iReloc/commit/e9fbb9c9a69ee8edac54891245ba96edaa962bbf"
+      },
+      "status": "ok",
+      "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
+      "defaultBranch": "main",
+      "stars": 1490,
+      "forks": 289,
+      "repositoryUpdatedAt": "2026-12-23T20:43:16Z",
+      "checkedAt": "2026-12-23T22:44:08.995989+00:00"
+    },
+    {
+      "name": "wloc",
+      "repository": "https://github.com/ios151/wloc",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": null,
+      "status": "not_found",
+      "error": "not_found"
+    },
+    {
+      "name": "wloc Community",
+      "repository": "https://github.com/xepes0/wloc",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": {
+        "sha": "69f09f3ce9120632ad505c1952ff997857dd1cb8",
+        "shortSha": "69f09f3",
+        "message": "docs: add disclaimer",
+        "date": "2026-09-18T01:03:40Z",
+        "author": "xepes0",
+        "url": "https://github.com/xepes0/wloc/commit/69f09f3ce9120632ad505c1952ff997857dd1cb8"
+      },
+      "status": "ok",
+      "description": "WLOC 社区维护版：基于 Yu9191/wloc 恢复，保留原作者历史与许可证，支持 Apple 网络定位测试及自部署。",
+      "defaultBranch": "main",
+      "stars": 804,
+      "forks": 353,
+      "repositoryUpdatedAt": "2026-12-23T11:01:54Z",
+      "checkedAt": "2026-12-23T22:44:10.288860+00:00"
+    },
+    {
+      "name": "wloc-ios-source",
+      "repository": "https://github.com/ios151/wloc-ios-source",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": null,
+      "status": "not_found",
+      "error": "not_found"
+    },
+    {
+      "name": "Rewrite",
+      "repository": "https://github.com/ios151/Rewrite",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": null,
+      "status": "not_found",
+      "error": "not_found"
+    },
+    {
+      "name": "Dev-Loopback",
+      "repository": "https://github.com/ios151/Rewrite",
+      "path": "Dev-Loopback",
+      "release": null,
+      "latestTag": null,
+      "latestCommit": null,
+      "status": "not_found",
+      "error": "not_found"
+    },
+    {
+      "name": "LocalDevVPN",
+      "repository": "https://github.com/jkcoxson/LocalDevVPN",
+      "path": null,
+      "release": null,
+      "latestTag": null,
+      "latestCommit": {
+        "sha": "7b4ebe74c42ec05a02f91b44c62c42b1cfd9240d",
+        "shortSha": "7b4ebe7",
+        "message": "chore: update readme",
+        "date": "2026-12-10T00:37:10Z",
+        "author": "se2crid",
+        "url": "https://github.com/jkcoxson/LocalDevVPN/commit/7b4ebe74c42ec05a02f91b44c62c42b1cfd9240d"
+      },
+      "status": "ok",
+      "description": "A VPN that works with SideStore and StikJIT. that supports being offline and much stabler then WireGuard",
+      "defaultBranch": "main",
+      "stars": 341,
+      "forks": 117,
+      "repositoryUpdatedAt": "2026-12-23T15:17:58Z",
+      "checkedAt": "2026-12-23T22:44:11.946532+00:00"
+    }
+  ]
+}
