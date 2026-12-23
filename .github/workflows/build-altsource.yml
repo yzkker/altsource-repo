@@ -1,143 +1,252 @@
-name: Build AltSource JSON
-run-name: Generate altsource.json from releases
+
+name: Build GitHub Project Update Tracker
+run-name: Track all 9 GitHub projects
 
 on:
-  workflow_dispatch: # 手动触发
+  workflow_dispatch:
   schedule:
-    - cron: '0 */6 * * *' # 每6小时自动抓取一次
+    - cron: '0 */6 * * *'
+
+permissions:
+  contents: write
 
 jobs:
-  generate-source:
+  generate-tracker:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+
     steps:
-      - name: Checkout repo
+      - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
 
-      - name: Install requests
+      - name: Install dependencies
         run: pip install requests
 
-      - name: Run script to fetch releases & build altsource.json
-        run: |
-          python3 << 'PYSCRIPT'
-          import requests
-          import json
-          import os
-
-          # ========== 真实仓库 + 从 IPA Info.plist 提取的真实 BundleID ==========
-          repos = [
-              {"repo": "huamidev/GestaltX",   "name": "GestaltX",  "bundleID": "com.huami.gestultx",     "icon": "https://avatars.githubusercontent.com/u/354314991?v=4", "ipa_suffix": ".ipa"},
-              {"repo": "QuinnTang74/3106",    "name": "3106",      "bundleID": "com.qingtang.3106",      "icon": "https://avatars.githubusercontent.com/u/96588526?v=4",  "ipa_suffix": ".ipa"},
-              {"repo": "hseons/WqManager",    "name": "WQManager", "bundleID": "mumu.pduola.WQManager",  "icon": "https://avatars.githubusercontent.com/u/355256034?v=4", "ipa_suffix": ".ipa"},
-              {"repo": "mengangs/ipadn",      "name": "iPadn",     "bundleID": "app.local.iPadn",        "icon": "https://avatars.githubusercontent.com/u/138592982?v=4", "ipa_suffix": "-unsigned.ipa", "ipa_exclude": "lite"},
-              {"repo": "zxsos/HGhub",         "name": "HGhubX",    "bundleID": "com.hghub.huangguo",     "icon": "https://avatars.githubusercontent.com/u/88264662?v=4",  "ipa_suffix": "_ios.ipa"},
-              {"repo": "34306/ForceDuoApp",   "name": "Force Duo", "bundleID": "com.34306.forceDuo",      "icon": "https://github.com/34306.png",  "ipa_suffix": ".ipa", "min_os": "27.0"},
-              {"repo": "Kianuni/Camlo",       "name": "Camlo",     "bundleID": "com.kianuni.Camlo",       "icon": "https://github.com/Kianuni.png", "ipa_suffix": ".ipa", "min_os": "26.0"},
-          ]
-
-          external_sources = [
-              "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
-              "https://raw.githubusercontent.com/kolbicz/WQFiles/main/source.json",
-          ]
-          # ========================================================
-
-          GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
-          headers = {}
-          if GITHUB_TOKEN:
-              headers["Authorization"] = f"token {GITHUB_TOKEN}"
-
-          source_base = {
-              "name": "My AltSource",
-              "icon": "https://avatars.githubusercontent.com/u/354314991?v=4",
-              "website": "https://github.com",
-              "apps": []
-          }
-
-          for item in repos:
-              repo_full = item["repo"]
-              print(f"Fetching latest release for {repo_full}")
-              url = f"https://api.github.com/repos/{repo_full}/releases/latest"
-              resp = requests.get(url, headers=headers)
-              if resp.status_code != 200:
-                  print(f"WARN: {repo_full} fetch failed, code={resp.status_code}")
-                  continue
-              rel = resp.json()
-
-              # 按 ipa_suffix 过滤，支持排除 lite / 指定 ios 专用包
-              ipa_asset = None
-              for asset in rel["assets"]:
-                  n = asset["name"].lower()
-                  if not n.endswith(item["ipa_suffix"]):
-                      continue
-                  if item.get("ipa_exclude") and item["ipa_exclude"] in n:
-                      continue
-                  ipa_asset = asset
-                  break
-              if not ipa_asset:
-                  print(f"WARN: {repo_full} no ipa asset found in release")
-                  continue
-
-              app_entry = {
-                  "name": item["name"],
-                  "bundleIdentifier": item["bundleID"],
-                  "version": rel["tag_name"].lstrip("v"),
-                  "versionDate": rel["published_at"],
-                  "downloadURL": ipa_asset["browser_download_url"],
-                  "size": ipa_asset["size"],
-                  "developerName": repo_full.split("/")[0],
-                  "localizedDescription": (rel.get("body") or "")[:800],
-                  "iconURL": item["icon"],
-                  "screenshotURLs": [],
-                  "minOSVersion": item.get("min_os", "15.0")
-              }
-              source_base["apps"].append(app_entry)
-
-          # Merge apps from projects that already maintain their own AltSource.
-          # Keep their native version history and metadata intact.
-          existing_bundle_ids = {
-              app.get("bundleIdentifier") for app in source_base["apps"]
-          }
-          for source_url in external_sources:
-              print(f"Fetching external source {source_url}")
-              resp = requests.get(source_url, headers=headers)
-              if resp.status_code != 200:
-                  print(f"WARN: external source fetch failed, code={resp.status_code}")
-                  continue
-              try:
-                  external_source = resp.json()
-              except ValueError as exc:
-                  print(f"WARN: external source JSON invalid: {exc}")
-                  continue
-
-              for app in external_source.get("apps", []):
-                  bundle_id = app.get("bundleIdentifier")
-                  if not bundle_id or bundle_id in existing_bundle_ids:
-                      continue
-                  source_base["apps"].append(app)
-                  existing_bundle_ids.add(bundle_id)
-
-          # 写出 altsource.json
-          with open("altsource.json", "w", encoding="utf-8") as f:
-              json.dump(source_base, f, ensure_ascii=False, indent=2)
-          print("OK: altsource.json generated")
-          PYSCRIPT
+      - name: Generate projects-tracker.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit & Push altsource.json
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add altsource.json
+          cat > update_tracker.py <<'PYTHON'
+          import os
+          import json
+          import requests
+          from datetime import datetime, timezone
+
+          API = "https://api.github.com"
+          TOKEN = os.environ.get("GITHUB_TOKEN", "")
+
+          headers = {
+              "Accept": "application/vnd.github+json",
+              "X-GitHub-Api-Version": "2022-11-28"
+          }
+          if TOKEN:
+              headers["Authorization"] = f"Bearer {TOKEN}"
+
+          # 全部 9 个项目
+          # Dev-Loopback 按之前列出的 Rewrite 子目录单独追踪
+          projects = [
+              {
+                  "name": "MLoc",
+                  "repo": "huami1314/mloc"
+              },
+              {
+                  "name": "Reloc2",
+                  "repo": "Reukix/Reloc2"
+              },
+              {
+                  "name": "iReloc",
+                  "repo": "copymuse/iReloc"
+              },
+              {
+                  "name": "wloc",
+                  "repo": "ios151/wloc"
+              },
+              {
+                  "name": "wloc Community",
+                  "repo": "xepes0/wloc"
+              },
+              {
+                  "name": "wloc-ios-source",
+                  "repo": "ios151/wloc-ios-source"
+              },
+              {
+                  "name": "Rewrite",
+                  "repo": "ios151/Rewrite"
+              },
+              {
+                  "name": "Dev-Loopback",
+                  "repo": "ios151/Rewrite",
+                  "path": "Dev-Loopback"
+              },
+              {
+                  "name": "LocalDevVPN",
+                  "repo": "jkcoxson/LocalDevVPN"
+              }
+          ]
+
+          session = requests.Session()
+          session.headers.update(headers)
+
+          def get_json(url, params=None):
+              try:
+                  response = session.get(
+                      url, params=params, timeout=30
+                  )
+                  if response.status_code == 404:
+                      return None, "not_found"
+                  response.raise_for_status()
+                  return response.json(), "ok"
+              except requests.RequestException as e:
+                  return None, str(e)
+
+          results = []
+
+          for item in projects:
+              repo = item["repo"]
+              base = f"{API}/repos/{repo}"
+              print(f"Checking {item['name']} ({repo})")
+
+              record = {
+                  "name": item["name"],
+                  "repository": f"https://github.com/{repo}",
+                  "path": item.get("path"),
+                  "release": None,
+                  "latestTag": None,
+                  "latestCommit": None,
+                  "status": "unknown"
+              }
+
+              # 仓库基本信息
+              info, info_status = get_json(base)
+
+              if info is None:
+                  record["status"] = (
+                      "not_found"
+                      if info_status == "not_found"
+                      else "error"
+                  )
+                  record["error"] = info_status
+                  results.append(record)
+                  continue
+
+              record["description"] = info.get("description")
+              record["defaultBranch"] = info.get("default_branch")
+              record["stars"] = info.get("stargazers_count", 0)
+              record["forks"] = info.get("forks_count", 0)
+              record["repositoryUpdatedAt"] = info.get("updated_at")
+              record["status"] = "ok"
+
+              # 最新 Release
+              release, release_status = get_json(
+                  f"{base}/releases/latest"
+              )
+
+              if release:
+                  record["release"] = {
+                      "tag": release.get("tag_name"),
+                      "name": release.get("name"),
+                      "version": release.get("tag_name"),
+                      "publishedAt": release.get("published_at"),
+                      "url": release.get("html_url"),
+                      "body": release.get("body"),
+                      "assets": [
+                          {
+                              "name": asset.get("name"),
+                              "downloadUrl": asset.get("browser_download_url"),
+                              "size": asset.get("size"),
+                              "contentType": asset.get("content_type")
+                          }
+                          for asset in release.get("assets", [])
+                      ]
+                  }
+
+              # 最新 Tag（没有 Release 时也能追踪）
+              tags, tags_status = get_json(
+                  f"{base}/tags",
+                  params={"per_page": 1}
+              )
+
+              if isinstance(tags, list) and tags:
+                  record["latestTag"] = {
+                      "name": tags[0].get("name"),
+                      "commit": tags[0].get("commit", {}).get("sha"),
+                      "url": tags[0].get("zipball_url")
+                  }
+
+              # 最新 Commit
+              commit_params = {"per_page": 1}
+              if item.get("path"):
+                  commit_params["path"] = item["path"]
+
+              commits, commit_status = get_json(
+                  f"{base}/commits",
+                  params=commit_params
+              )
+
+              if isinstance(commits, list) and commits:
+                  c = commits[0]
+                  commit_data = c.get("commit", {})
+                  author = commit_data.get("author") or {}
+
+                  record["latestCommit"] = {
+                      "sha": c.get("sha"),
+                      "shortSha": (c.get("sha") or "")[:7],
+                      "message": commit_data.get("message"),
+                      "date": author.get("date"),
+                      "author": author.get("name"),
+                      "url": c.get("html_url")
+                  }
+              elif commit_status != "ok":
+                  record["commitError"] = commit_status
+
+              record["checkedAt"] = datetime.now(
+                  timezone.utc
+              ).isoformat()
+
+              results.append(record)
+
+          output = {
+              "schemaVersion": 1,
+              "generatedAt": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+              "checkInterval": "6 hours",
+              "totalProjects": len(results),
+              "projects": results
+          }
+
+          with open(
+              "projects-tracker.json",
+              "w",
+              encoding="utf-8"
+          ) as f:
+              json.dump(
+                  output,
+                  f,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          print("Generated projects-tracker.json")
+          print(f"Tracked projects: {len(results)}")
+          PYTHON
+
+          python update_tracker.py
+
+      - name: Commit and push JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add projects-tracker.json
+
           if git diff --cached --quiet; then
-            echo "No changes, skip commit"
+            echo "No changes detected."
           else
-            git commit -m "Auto update altsource.json from latest releases"
+            git commit -m "chore: update project tracker"
             git push
           fi
