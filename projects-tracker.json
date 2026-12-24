@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:34:13.802544+00:00",
+  "generatedAt": "2026-12-24T22:38:10.050707+00:00",
   "checkInterval": "6 hours",
   "totalProjects": 9,
   "projects": [
@@ -40,10 +40,10 @@
       "status": "ok",
       "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
       "defaultBranch": "main",
-      "stars": 254,
-      "forks": 49,
-      "repositoryUpdatedAt": "2026-12-24T13:27:00Z",
-      "checkedAt": "2026-12-24T13:34:10.102520+00:00"
+      "stars": 272,
+      "forks": 52,
+      "repositoryUpdatedAt": "2026-12-24T20:40:28Z",
+      "checkedAt": "2026-12-24T22:38:06.005313+00:00"
     },
     {
       "name": "Reloc2",
@@ -52,20 +52,20 @@
       "release": null,
       "latestTag": null,
       "latestCommit": {
-        "sha": "6889caa7b79d717cd5e69f047724fab33d1a7159",
-        "shortSha": "6889caa",
-        "message": "Update README: add Quantumult X Tailscale support and iPhone test status",
-        "date": "2026-12-23T06:55:46Z",
+        "sha": "362eb2b5589bd4301f3d82960da3610f519753eb",
+        "shortSha": "362eb2b",
+        "message": "Update README: document Quantumult X via-interface=%TUN% requirement (#1)",
+        "date": "2026-12-24T17:18:40Z",
         "author": "Reukix",
-        "url": "https://github.com/Reukix/Reloc2/commit/6889caa7b79d717cd5e69f047724fab33d1a7159"
+        "url": "https://github.com/Reukix/Reloc2/commit/362eb2b5589bd4301f3d82960da3610f519753eb"
       },
       "status": "ok",
       "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
       "defaultBranch": "main",
-      "stars": 540,
-      "forks": 143,
-      "repositoryUpdatedAt": "2026-12-24T13:30:56Z",
-      "checkedAt": "2026-12-24T13:34:10.926258+00:00"
+      "stars": 575,
+      "forks": 157,
+      "repositoryUpdatedAt": "2026-12-24T22:36:06Z",
+      "checkedAt": "2026-12-24T22:38:07.122060+00:00"
     },
     {
       "name": "iReloc",
@@ -103,10 +103,10 @@
       "status": "ok",
       "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
       "defaultBranch": "main",
-      "stars": 1522,
+      "stars": 1537,
       "forks": 298,
-      "repositoryUpdatedAt": "2026-12-24T13:00:21Z",
-      "checkedAt": "2026-12-24T13:34:11.722738+00:00"
+      "repositoryUpdatedAt": "2026-12-24T21:47:03Z",
+      "checkedAt": "2026-12-24T22:38:07.971743+00:00"
     },
     {
       "name": "wloc",
@@ -135,10 +135,10 @@
       "status": "ok",
       "description": "WLOC 社区维护版：基于 Yu9191/wloc 恢复，保留原作者历史与许可证，支持 Apple 网络定位测试及自部署。",
       "defaultBranch": "main",
-      "stars": 805,
+      "stars": 806,
       "forks": 353,
-      "repositoryUpdatedAt": "2026-12-24T07:26:25Z",
-      "checkedAt": "2026-12-24T13:34:12.578389+00:00"
+      "repositoryUpdatedAt": "2026-12-24T15:12:33Z",
+      "checkedAt": "2026-12-24T22:38:08.895026+00:00"
     },
     {
       "name": "wloc-ios-source",
@@ -190,7 +190,7 @@
       "stars": 344,
       "forks": 119,
       "repositoryUpdatedAt": "2026-12-24T05:21:22Z",
-      "checkedAt": "2026-12-24T13:34:13.802529+00:00"
+      "checkedAt": "2026-12-24T22:38:10.050689+00:00"
     }
   ]
 }
