@@ -1,0 +1,17 @@
+{
+  "com.huami.gestultx": { "repo": "huami1314/GestaltX", "asset": "^GestaltX_.*\\.ipa$" },
+  "mumu.pduola.WQManager": { "repo": "hseons/WQManager", "asset": "^WQManager-.*\\.ipa$" },
+  "mumu.pduola.HDManager": { "repo": "hseons/WQManager", "asset": "^HDmanager-.*\\.ipa$" },
+  "app.local.iPadn": { "repo": "mengangs/ipadn", "asset": "^iPadn-.*\\.ipa$" },
+  "com.hghub.huangguo": { "repo": "zxsos/HGhubX", "asset": ".*\\.ipa$" },
+  "com.34306.forceDuo": { "repo": "34306/ForceDuoApp", "asset": ".*\\.ipa$" },
+  "com.kianuni.Camlo": { "repo": "Kianuni/Camlo", "asset": ".*\\.ipa$" },
+  "cz.kolbi.wqfiles": { "repo": "kolbicz/WQFiles", "asset": "^WQFiles\\.ipa$", "mode": "versions" },
+  "com.sociart.fpsync": { "repo": "soci-art/3uFPSync-iOS", "asset": "^3uFPSync-iOS-.*\\.ipa$" },
+  "wiki.qaq.autorun.lite": { "repo": "owngoal-dev/AutoRun", "asset": "^AutoRunLite_.*\\.ipa$" },
+  "me.ssus.placard": { "repo": "LinkPass888/placard", "asset": ".*\\.ipa$" },
+  "app.swiftgram.ios": { "repo": "RegramDev/Regram-ios", "asset": "^Reza-.*\\.ipa$" },
+  "com.ireloc.ios": { "repo": "copymuse/iReloc", "asset": ".*\\.ipa$" },
+  "com.local.nearbyerase": { "repo": "MchinaMd57764/version-safe-erase", "asset": ".*\\.ipa$" },
+  "com.example.wcduoglass": { "repo": "PIE-xu/WCDuoGlass", "asset": ".*\\.ipa$" }
+}
