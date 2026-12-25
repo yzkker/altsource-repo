@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T04:49:20.698539+00:00",
+  "generatedAt": "2026-12-25T05:25:22.909153+00:00",
   "checkInterval": "6 hours",
   "totalProjects": 9,
   "projects": [
@@ -40,10 +40,10 @@
       "status": "ok",
       "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
       "defaultBranch": "main",
-      "stars": 283,
+      "stars": 285,
       "forks": 52,
-      "repositoryUpdatedAt": "2026-12-25T03:58:43Z",
-      "checkedAt": "2026-12-25T04:49:17.351878+00:00"
+      "repositoryUpdatedAt": "2026-12-25T04:55:31Z",
+      "checkedAt": "2026-12-25T05:25:18.793813+00:00"
     },
     {
       "name": "Reloc2",
@@ -62,10 +62,10 @@
       "status": "ok",
       "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
       "defaultBranch": "main",
-      "stars": 606,
-      "forks": 165,
-      "repositoryUpdatedAt": "2026-12-25T04:35:46Z",
-      "checkedAt": "2026-12-25T04:49:18.170430+00:00"
+      "stars": 609,
+      "forks": 166,
+      "repositoryUpdatedAt": "2026-12-25T05:15:44Z",
+      "checkedAt": "2026-12-25T05:25:19.870520+00:00"
     },
     {
       "name": "iReloc",
@@ -105,8 +105,8 @@
       "defaultBranch": "main",
       "stars": 1542,
       "forks": 299,
-      "repositoryUpdatedAt": "2026-12-25T03:03:30Z",
-      "checkedAt": "2026-12-25T04:49:18.848728+00:00"
+      "repositoryUpdatedAt": "2026-12-25T05:03:54Z",
+      "checkedAt": "2026-12-25T05:25:20.707859+00:00"
     },
     {
       "name": "wloc",
@@ -138,7 +138,7 @@
       "stars": 807,
       "forks": 353,
       "repositoryUpdatedAt": "2026-12-25T00:17:00Z",
-      "checkedAt": "2026-12-25T04:49:19.677895+00:00"
+      "checkedAt": "2026-12-25T05:25:21.722458+00:00"
     },
     {
       "name": "wloc-ios-source",
@@ -187,10 +187,10 @@
       "status": "ok",
       "description": "A VPN that works with SideStore and StikJIT. that supports being offline and much stabler then WireGuard",
       "defaultBranch": "main",
-      "stars": 348,
+      "stars": 349,
       "forks": 121,
-      "repositoryUpdatedAt": "2026-12-25T03:37:46Z",
-      "checkedAt": "2026-12-25T04:49:20.698522+00:00"
+      "repositoryUpdatedAt": "2026-12-25T05:00:08Z",
+      "checkedAt": "2026-12-25T05:25:22.909136+00:00"
     }
   ]
 }
