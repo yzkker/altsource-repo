@@ -237,16 +237,22 @@ jobs:
 
           python update_tracker.py
 
+      - name: Refresh altsource.json from upstream releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python update_altsource.py
+
       - name: Commit and push JSON
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add projects-tracker.json
+          git add projects-tracker.json altsource.json
 
           if git diff --cached --quiet; then
             echo "No changes detected."
           else
-            git commit -m "chore: update project tracker"
+            git commit -m "chore: update project tracker and altsource index"
             git push
           fi
