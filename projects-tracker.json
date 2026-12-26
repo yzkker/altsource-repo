@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:21:34.727864+00:00",
+  "generatedAt": "2026-12-26T12:44:02.596816+00:00",
   "checkInterval": "6 hours",
   "totalProjects": 9,
   "projects": [
@@ -40,10 +40,10 @@
       "status": "ok",
       "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
       "defaultBranch": "main",
-      "stars": 307,
+      "stars": 313,
       "forks": 52,
-      "repositoryUpdatedAt": "2026-12-26T03:09:14Z",
-      "checkedAt": "2026-12-26T05:21:30.744932+00:00"
+      "repositoryUpdatedAt": "2026-12-26T10:40:11Z",
+      "checkedAt": "2026-12-26T12:43:57.958632+00:00"
     },
     {
       "name": "Reloc2",
@@ -62,10 +62,10 @@
       "status": "ok",
       "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
       "defaultBranch": "main",
-      "stars": 657,
-      "forks": 176,
-      "repositoryUpdatedAt": "2026-12-26T05:07:12Z",
-      "checkedAt": "2026-12-26T05:21:31.664009+00:00"
+      "stars": 670,
+      "forks": 182,
+      "repositoryUpdatedAt": "2026-12-26T12:10:20Z",
+      "checkedAt": "2026-12-26T12:43:59.019078+00:00"
     },
     {
       "name": "iReloc",
@@ -103,10 +103,10 @@
       "status": "ok",
       "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
       "defaultBranch": "main",
-      "stars": 1580,
+      "stars": 1587,
       "forks": 303,
-      "repositoryUpdatedAt": "2026-12-26T04:58:02Z",
-      "checkedAt": "2026-12-26T05:21:32.479537+00:00"
+      "repositoryUpdatedAt": "2026-12-26T12:15:12Z",
+      "checkedAt": "2026-12-26T12:43:59.982244+00:00"
     },
     {
       "name": "wloc",
@@ -135,10 +135,10 @@
       "status": "ok",
       "description": "WLOC 社区维护版：基于 Yu9191/wloc 恢复，保留原作者历史与许可证，支持 Apple 网络定位测试及自部署。",
       "defaultBranch": "main",
-      "stars": 809,
+      "stars": 810,
       "forks": 353,
-      "repositoryUpdatedAt": "2026-12-26T03:59:04Z",
-      "checkedAt": "2026-12-26T05:21:33.456134+00:00"
+      "repositoryUpdatedAt": "2026-12-26T06:48:08Z",
+      "checkedAt": "2026-12-26T12:44:01.144992+00:00"
     },
     {
       "name": "wloc-ios-source",
@@ -189,8 +189,8 @@
       "defaultBranch": "main",
       "stars": 355,
       "forks": 122,
-      "repositoryUpdatedAt": "2026-12-26T04:02:20Z",
-      "checkedAt": "2026-12-26T05:21:34.727848+00:00"
+      "repositoryUpdatedAt": "2026-12-26T12:40:01Z",
+      "checkedAt": "2026-12-26T12:44:02.596798+00:00"
     }
   ]
 }
