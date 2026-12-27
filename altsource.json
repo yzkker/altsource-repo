@@ -93,6 +93,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.94",
+          "buildVersion": "0.9.94",
+          "date": "2026-12-27",
+          "size": 4429123,
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.93",
           "buildVersion": "0.9.93",
           "date": "2026-12-25",
@@ -576,9 +584,9 @@
       "name": "Reza",
       "bundleIdentifier": "app.swiftgram.ios",
       "version": "13.5",
-      "versionDate": "2026-12-19T14:01:39Z",
-      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
-      "size": 133439467,
+      "versionDate": "2026-12-27T16:08:44Z",
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34674/Reza-13.5-b34674.ipa",
+      "size": 133481554,
       "developerName": "RegramDev",
       "subtitle": "基于 Telegram iOS 的开源增强客户端",
       "localizedDescription": "Reza 是基于 Telegram iOS 源码维护的开源第三方客户端（构建 b34673）。\n\n**本版更新**\n- ReSieve 升级至 1.6.0（2026-12-19.1 权重，阈值 0.96），收敛入群验证、新闻来源标注等误杀。\n- 上线官方 AltStore / SideStore 源 `https://reza.vki.im/source.json`；GitHub API 限流时自动回退 Cloudflare 备用源与镜像下载。\n- 新增不活跃群组与频道一键清理、受保护会话强制转发、脱敏训练数据集导出。\n- 修复下载/上传偶发卡死、Postbox 存储体积膨胀 8 倍、截图水印含 Regram 品牌等问题。\n\n⚠️ 该包为 ad-hoc 签名、无描述文件，需自备证书重签或用 TrollStore 安装；覆盖安装请沿用原签名身份。",
