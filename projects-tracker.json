@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T21:59:58.625221+00:00",
+  "generatedAt": "2026-12-28T05:40:16.342450+00:00",
   "checkInterval": "6 hours",
   "totalProjects": 9,
   "projects": [
@@ -40,10 +40,10 @@
       "status": "ok",
       "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
       "defaultBranch": "main",
-      "stars": 326,
-      "forks": 54,
-      "repositoryUpdatedAt": "2026-12-27T19:24:44Z",
-      "checkedAt": "2026-12-27T21:59:54.589165+00:00"
+      "stars": 328,
+      "forks": 55,
+      "repositoryUpdatedAt": "2026-12-28T00:24:49Z",
+      "checkedAt": "2026-12-28T05:40:10.956571+00:00"
     },
     {
       "name": "Reloc2",
@@ -62,10 +62,10 @@
       "status": "ok",
       "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
       "defaultBranch": "main",
-      "stars": 685,
-      "forks": 187,
-      "repositoryUpdatedAt": "2026-12-27T21:06:24Z",
-      "checkedAt": "2026-12-27T21:59:55.463019+00:00"
+      "stars": 703,
+      "forks": 190,
+      "repositoryUpdatedAt": "2026-12-28T05:38:54Z",
+      "checkedAt": "2026-12-28T05:40:12.064751+00:00"
     },
     {
       "name": "iReloc",
@@ -103,10 +103,10 @@
       "status": "ok",
       "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
       "defaultBranch": "main",
-      "stars": 1614,
+      "stars": 1613,
       "forks": 307,
-      "repositoryUpdatedAt": "2026-12-27T20:22:34Z",
-      "checkedAt": "2026-12-27T21:59:56.398967+00:00"
+      "repositoryUpdatedAt": "2026-12-28T05:26:39Z",
+      "checkedAt": "2026-12-28T05:40:13.314045+00:00"
     },
     {
       "name": "wloc",
@@ -138,7 +138,7 @@
       "stars": 812,
       "forks": 352,
       "repositoryUpdatedAt": "2026-12-27T08:20:18Z",
-      "checkedAt": "2026-12-27T21:59:57.395325+00:00"
+      "checkedAt": "2026-12-28T05:40:14.580326+00:00"
     },
     {
       "name": "wloc-ios-source",
@@ -187,10 +187,10 @@
       "status": "ok",
       "description": "A VPN that works with SideStore and StikJIT. that supports being offline and much stabler then WireGuard",
       "defaultBranch": "main",
-      "stars": 361,
-      "forks": 125,
-      "repositoryUpdatedAt": "2026-12-27T16:41:55Z",
-      "checkedAt": "2026-12-27T21:59:58.625206+00:00"
+      "stars": 364,
+      "forks": 127,
+      "repositoryUpdatedAt": "2026-12-28T04:06:42Z",
+      "checkedAt": "2026-12-28T05:40:16.342433+00:00"
     }
   ]
 }
