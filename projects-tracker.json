@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T23:19:01.834664+00:00",
+  "generatedAt": "2026-12-30T05:45:09.041401+00:00",
   "checkInterval": "6 hours",
   "totalProjects": 9,
   "projects": [
@@ -40,10 +40,10 @@
       "status": "ok",
       "description": "Device location spoofing via the CVE-2026-114015 gs-loc MITM. Based on wloc-ios.",
       "defaultBranch": "main",
-      "stars": 338,
+      "stars": 341,
       "forks": 57,
-      "repositoryUpdatedAt": "2026-12-29T21:07:28Z",
-      "checkedAt": "2026-12-29T23:18:57.659198+00:00"
+      "repositoryUpdatedAt": "2026-12-30T04:30:45Z",
+      "checkedAt": "2026-12-30T05:45:04.852860+00:00"
     },
     {
       "name": "Reloc2",
@@ -62,10 +62,10 @@
       "status": "ok",
       "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
       "defaultBranch": "main",
-      "stars": 816,
-      "forks": 221,
-      "repositoryUpdatedAt": "2026-12-29T20:22:08Z",
-      "checkedAt": "2026-12-29T23:18:58.549057+00:00"
+      "stars": 824,
+      "forks": 220,
+      "repositoryUpdatedAt": "2026-12-30T05:32:21Z",
+      "checkedAt": "2026-12-30T05:45:05.784516+00:00"
     },
     {
       "name": "iReloc",
@@ -103,10 +103,10 @@
       "status": "ok",
       "description": "iOS accessory-level location simulator(Virtual Accessory GPS) ",
       "defaultBranch": "main",
-      "stars": 1659,
-      "forks": 316,
-      "repositoryUpdatedAt": "2026-12-29T22:49:18Z",
-      "checkedAt": "2026-12-29T23:18:59.489435+00:00"
+      "stars": 1665,
+      "forks": 317,
+      "repositoryUpdatedAt": "2026-12-30T05:43:44Z",
+      "checkedAt": "2026-12-30T05:45:06.701101+00:00"
     },
     {
       "name": "wloc",
@@ -135,10 +135,10 @@
       "status": "ok",
       "description": "WLOC 社区维护版：基于 Yu9191/wloc 恢复，保留原作者历史与许可证，支持 Apple 网络定位测试及自部署。",
       "defaultBranch": "main",
-      "stars": 812,
+      "stars": 813,
       "forks": 352,
-      "repositoryUpdatedAt": "2026-12-29T15:28:11Z",
-      "checkedAt": "2026-12-29T23:19:00.499229+00:00"
+      "repositoryUpdatedAt": "2026-12-30T05:28:25Z",
+      "checkedAt": "2026-12-30T05:45:07.739441+00:00"
     },
     {
       "name": "wloc-ios-source",
@@ -188,9 +188,9 @@
       "description": "A VPN that works with SideStore and StikJIT. that supports being offline and much stabler then WireGuard",
       "defaultBranch": "main",
       "stars": 370,
-      "forks": 127,
+      "forks": 128,
       "repositoryUpdatedAt": "2026-12-29T22:45:18Z",
-      "checkedAt": "2026-12-29T23:19:01.834647+00:00"
+      "checkedAt": "2026-12-30T05:45:09.041387+00:00"
     }
   ]
 }
